@@ -1,0 +1,15 @@
+GateKeeper
+----------
+GateKeeper is a multi-tenant API gateway built with Java 21 and Spring Boot. Tenants map public paths to their own backends, set traffic policies, and track requests.
+
+Key Features (The Specs)
+• API Management gives tenant admins control over versioned routes and stores configurations in PostgreSQL.
+• Smart Gateway matches and forwards requests, enforces method and timeout rules, and uses Redis for rate limiting and idempotency.
+• Kafka broadcasts route changes and carries request events to Analytics. Analytics stores events in MongoDB and provides tenant-scoped reports for traffic, errors, and latency.
+
+Try the demo
+Demo Website opens Octave Room, an instrument store whose API traffic goes through GateKeeper. Tenant Admin opens the dashboard for managing routes and viewing request analytics.
+
+Public Tenant Admin demo login
+Username: instrument-tenent
+Password: 12345678

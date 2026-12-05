@@ -2,3 +2,7 @@ The Exchange Platform is a completely built-out web application so that users ca
 Detail Analysis:
 frontend : https://github.com/Tech-Achintya/frontend_Eexchange
 backend : https://github.com/Tech-Achintya/backend_Eexchange
+
+Public Eexchange demo login
+Username: 24BSC112690@cuchd.in
+Password: 12345678

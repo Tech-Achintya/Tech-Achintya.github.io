@@ -3,6 +3,15 @@ import './MainContent.css';
 
 const softwareProjects = [
   {
+    title: "GateKeeper",
+    tech: "Java 21 • Spring Boot • Kafka • Redis • PostgreSQL • MongoDB",
+    year: "'26",
+    color: "var(--accent-secondary)",
+    url: "https://instruments-e-commerce-gatekeeper-f.vercel.app/",
+    adminUrl: "https://tenent-admin-ui.vercel.app/",
+    github: "https://github.com/Tech-Achintya/gateway-microservice-apigateway"
+  },
+  {
     title: "Collaborative Workspace",
     tech: "Next.js • React • WebSockets",
     year: "'24",
@@ -215,8 +224,8 @@ const MainContent = () => {
                   {proj.url ? (
                     <div className="iframe-wrapper">
                       <iframe 
-                        src={proj.url} 
-                        title={proj.title} 
+                        src={proj.adminUrl ?? proj.url}
+                        title={proj.adminUrl ? proj.title + " Tenant Admin" : proj.title}
                         className="site-preview"
                         scrolling="no"
                       />
@@ -249,12 +258,17 @@ const MainContent = () => {
                   <div className="project-actions">
                     {proj.url ? (
                       <a href={proj.url} target="_blank" rel="noopener noreferrer" className="action-link">
-                        <span className="action-icon">▶</span> Stream Now
+                        <span className="action-icon">▶</span> {proj.adminUrl ? "Demo Website" : "Stream Now"}
                       </a>
                     ) : (
                       <span className="action-link disabled">
                         <span className="action-icon">∅</span> Unreleased
                       </span>
+                    )}
+                    {proj.adminUrl && (
+                      <a href={proj.adminUrl} target="_blank" rel="noopener noreferrer" className="action-btn">
+                        Tenant Admin
+                      </a>
                     )}
                     {proj.github && (
                       <a href={proj.github} target="_blank" rel="noopener noreferrer" className="action-btn">

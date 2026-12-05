@@ -1,0 +1,11 @@
+Shopify UI/UX
+-------------
+A frontend design project built with React and JavaScript that explores the look and feel of a Shopify-style storefront.
+
+Design Focus (The Specs)
+• Layout and visual hierarchy guide visitors through the storefront.
+• Typography, spacing, and imagery create a consistent visual style.
+• The demo focuses on the storefront interface and browsing experience.
+
+Tech Stack (The Gear)
+• React and JavaScript
